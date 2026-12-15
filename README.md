@@ -15,6 +15,17 @@ I spent more than ten years in factories improving processes with Lean, SMED and
 
 All my games are together in the [Games](https://github.com/NathyMacedo19/Games) repository.
 
+## Coursework
+
+My college assignments live in a separate organisation, [**College-Dublin**](https://github.com/College-Dublin), grouped by module:
+
+- **Mobile App Development:** Android apps in Kotlin
+- **Modern Programming:** object-oriented C# and MVC
+- **UI/UX:** HTML and CSS projects
+- **Programming:** Python
+
+[![College-Dublin](https://img.shields.io/badge/College--Dublin-Coursework-8ED1F0?style=flat-square&logo=github&logoColor=white)](https://github.com/College-Dublin)
+
 ## Tools I use
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
