@@ -37,6 +37,7 @@ My college assignments live in a separate organisation, [**College-Dublin**](htt
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Unreal Engine (learning)](https://img.shields.io/badge/Unreal%20Engine-learning-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
 ![Twine](https://img.shields.io/badge/Twine-2E7D32?style=flat-square)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
